@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.card {
+  background: #f5f5f5;
+}
